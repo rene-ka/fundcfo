@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.6.0
+
+Content: every CFO skill gets guidance. Beta.
+
+- One skill folder per CFO skill (15), each naming the reference pages and processes it uses and what it doesn't cover yet. "Answer fund dynamics / LPA question" becomes `fund-rules`.
+- `references/`: shared reference pages on valuation, LP reporting, internal reporting, portfolio monitoring, accounting, audit, tax, regulation, marketing rules, AML/KYC, ESG, cash management, payment security, FX hedging, insurance, cybersecurity, fund operations, the management company, fund setup and the annual cycle.
+- Around 30 process templates, from the quarterly LP report and valuation round to payments, audit and year-end; eight are stubs marked not built yet. The draft-report review also flags NAV mismatches, sensitive information and valuation questions.
+- General CFO approach: keep it simple, go slow on cash and tax, protect the portfolio and relationships, and an opinionated stance with **Debatable** markers.
+- Handbook gets `structure.md` for the setup's structural facts; existing projects get it on upgrade. It supports funds still in setup.
+- `skills/fundcfo/references/` renamed `system/`.
+
 ## 0.5.1
 
 MIT license.

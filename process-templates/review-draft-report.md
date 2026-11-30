@@ -33,6 +33,13 @@ Compare like with like: same period, same basis (gross or net), same entity, sam
 
 You flag where documents disagree. You don't decide which figure is right, and you don't reconcile against a ledger or any other authoritative source. Checking the report against the guidelines the fund has to adhere to is not part of this version.
 
+## Also flag, as general notes
+
+- **NAV and partners' capital vs the accounts**, if accounts are among the sources. They must match; a Q4 report must match the annual financial statements.
+- **Sensitive information**: undisclosed financing rounds, co-investors the company hasn't announced, key-personnel or strategy changes, anything close to an IPO. Reports leak; the company matters more than the report. See `lp-reporting.md`.
+- **Valuations**: a holding valued above its last round, a jump to zero with no step down before, or a write-down without a consistent explanation. Word these as questions; the fund's policy may differ. See `valuation.md`.
+- **Dilution**: commentary that quotes a company's headline valuation growth next to a much smaller change in the fund's value isn't necessarily wrong. Flag only if the text implies they should match.
+
 ## Method
 
 1. **Timestamp.** Run `date -u +%Y-%m-%dT%H:%M:%SZ` once at the start and use that value for the run. Never guess the time. If you can't run it, ask the user for the date and time.

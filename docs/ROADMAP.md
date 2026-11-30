@@ -1,14 +1,14 @@
 # Roadmap
 
-## 0.5: structure (current)
+## 0.6: content (current, beta)
 
-Instructions and data separated: one data root (`~/Documents/FundCFO` or `FUNDCFO_HOME`) with projects, handbook, tasks, process templates, CFO skills list, assistant and auto modes, versioned data with upgrades.
+Guidance for every CFO skill, shared reference pages and process templates. Each skill names what it doesn't cover yet.
 
-## 0.6: content
+## 0.6.x
 
-- Knowledge from fundcfo.co mapped into CFO skills, process templates and references.
-- First process templates from that material: quarterly reporting, with portfolio-company updates and the management letter as sub-processes.
-- Credit fundcfo.co as the content source.
+- Fill the gaps the skills list, starting with the stub templates (management letter, portfolio-company updates, notices, regulatory filings, FATCA/CRS, ESG, AGM, distributions).
+- Fund-level calculations as a reference: IRR, TVPI, DPI, fees, carry waterfalls.
+- LPA mechanics: equalisation, side letters, key person, defaults, extensions.
 
 ## Later
 
@@ -29,5 +29,7 @@ Instructions and data separated: one data root (`~/Documents/FundCFO` or `FUNDCF
 
 What FundCFO says it covers versus what it has instructions for:
 
-- **Judgment**: little guidance yet on how a CFO should handle situations outside the live skills.
-- **Technical process templates**: none yet for areas such as US tax reporting, PFIC or UBTI.
+- **Calculations and LPA mechanics**: no reference yet for performance metrics, fee and carry calculations, or most LPA terms.
+- **Jurisdictions**: tax and regulation pages cover the US and Germany best; the UK, Luxembourg, offshore and others only in general terms.
+- **Conflicts of interest**: not covered yet.
+- **Rules change**: reference pages describe principles. Check current law before relying on specifics.

@@ -5,7 +5,7 @@ fundcfo.ai: an assistant for the CFO of a VC fund. It runs in Claude Cowork and 
 ## How it works (TL;DR)
 
 - **CFO skills** bring the judgment: how a CFO thinks about tasks, reporting, risk, modelling or contracts.
-- FundCFO ships **process templates**: generic how-tos for fund-CFO work, such as quarterly reporting, with common pitfalls and important notes.
+- FundCFO ships **process templates**: generic how-tos for fund-CFO work, such as quarterly reporting, with common pitfalls and important notes. **Reference pages** hold the background: valuation, reporting standards, tax, regulation, cash and more.
 - Your data lives in one place, `~/Documents/FundCFO`, with one **project** per setup (most people have one). A project holds your **handbook** for the whole setup, across all funds and vehicles. Its **processes** are the templates copied and adapted to your setup: who does what, where the files are, which deadlines apply.
 - Day-to-day work runs as **tasks** ("Q1 2027 reporting"): short entries that point to a process and move across a kanban board (Backlog, Next up, In progress, Done, Dropped). When a task shows that the process is missing something, the process gets updated for next time.
 - `/fundcfo` gives you a status line and a fixed Menu. You can also call any skill directly.
@@ -15,13 +15,15 @@ More detail: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## CFO skills
 
-Explore and learn about the structure · Review overall tasks (CFO 360) · Do a specific task · Drive a process · Confirm or check something · Do reporting · Answer fund dynamics and LPA questions · Look at something from a risk perspective · Strategize on operations · Strategize on the fund · Model something · Research something · Prepare payments · Create or review financial accounts · Exegesis: interpret rules, regulation and contracts
+Explore and learn about the structure · Review overall tasks (CFO 360) · Do a specific task · Drive a process · Confirm or check something · Do reporting · Fund rules: LPA, regulation, tax obligations · Look at something from a risk perspective · Strategize on operations · Strategize on the fund · Model something · Research something · Prepare payments · Create or review financial accounts · Exegesis: interpret rules, regulation and contracts
 
 ## Status
 
-**Version 0.5.1 (pilot).** The structure is in place: data root and projects, handbook, tasks, process templates and the CFO skills list. Most CFO skills are not live yet. See [docs/ROADMAP.md](docs/ROADMAP.md).
+**Version 0.6.0 (beta).** Every CFO skill now has guidance, backed by shared reference pages and around 30 process templates. Each skill says what it doesn't cover yet; expect gaps. See [docs/ROADMAP.md](docs/ROADMAP.md).
 
-Live now:
+FundCFO is opinionated. It takes positions on how to run fund finance, and marks the contested ones as debatable so you can follow your own setup instead.
+
+Most developed so far:
 
 - **Tasks**: add, review and work through your task list.
 - **Do reporting → Review a draft report.** It cross-checks a draft report and flags disagreements for you to judge. You give it the draft, plus whatever you have of:

@@ -30,7 +30,7 @@ mode: assistant
 `tasks.md`:
 
 ```
-- [Next up] Onboarding | Get a sense of the setup: what exists, where it lives, who does what. Anything without a process goes to Open gaps in the handbook. | |
+- [Next up] Onboarding | Get a sense of the setup: fill in handbook/structure.md, then what exists, where it lives, who does what. Anything without a process goes to Open gaps in the handbook. | |
 - [Backlog] Complete the handbook | Write up the setup's processes, working through Open gaps | |
 ```
 
@@ -72,6 +72,36 @@ One file per process in processes/.
 ## Open gaps
 
 Things the setup has no process for yet.
+```
+
+`handbook/structure.md`:
+
+```
+# Structure
+
+Status: in setup
+
+Update this as you learn the setup. "in setup" means the structure is still being designed or isn't known yet; change it to "operating" once the fund runs.
+
+## Entities
+Fund(s), GP, management company, SPVs, feeders, blockers, carry vehicles. One line each: name, type, domicile.
+
+## Regulatory status
+For example: sub-threshold AIFM, EuVECA, authorised AIFM, host AIFM, exempt reporting adviser, offshore licence.
+
+## Standards
+- Accounting: IFRS, local GAAP or US GAAP
+- LP reporting standard named in the LPA: Invest Europe, ILPA or other
+- Valuation basis: IPEV or other
+- Fiscal year end, reporting frequency and deadlines
+
+## Countries
+- LP countries
+- Investment countries
+- Where the team works
+
+## Fund terms
+Vintage, size, investment period, management fee basis, carry and hurdle. Point to the LPA for detail.
 ```
 
 Create `handbook/processes/` and `handbook/reference/` when the first file goes into them.

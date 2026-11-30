@@ -23,16 +23,18 @@ The Menu is fixed and part of the shared operating rules:
 
 **Instructions**
 
-- **CFO skills**: the ways a CFO works, such as reviewing tasks, exploring the structure, reporting, risk, modelling and interpreting contracts. They carry judgment and know-how, not fixed procedures. Background material that isn't judgment or procedure sits in a skill's `references/` folder.
+- **CFO skills**: the ways a CFO works, such as reviewing tasks, exploring the structure, reporting, risk, modelling and interpreting contracts. They carry judgment and know-how, not fixed procedures. Each has its own folder, says which reference pages and process templates it uses, and names what it doesn't cover yet.
 - **General CFO approach**: the judgment every skill applies. It is part of the shared operating rules, not a skill of its own.
 - **System skills**: what FundCFO itself does. These are startup on every run, setup, upgrades, and turning a process template into a process.
 - **Process templates**: generic how-tos for recurring work, such as quarterly reporting, including common pitfalls and important notes. CFO skills link to them where a procedure matters.
+- **Reference pages**: shared background knowledge (valuation, LP reporting, tax, regulation, cash and more), one page per topic, used by several skills. FundCFO is opinionated; contested positions are marked **Debatable**.
 
 **Data, per project**
 
 A project is one team's setup across all its funds and vehicles. Most people have one. A second can be useful for experimenting, or for running CFO services for several managers. The active project stays active until you switch. A project lives in the data root by default, but can live in any folder, such as a shared drive or one that isn't synced to the cloud; the root config records where.
 
 - **Handbook**: the high-level description of the setup, plus:
+  - **Structure**: the setup's structural facts: entities, domicile, regulatory status, accounting and reporting standards, LP and investment countries. Marked "in setup" while a fund is still being designed.
   - **Processes**: process templates copied into the handbook and adapted. For example: "Quarterly reporting: the admin sends data on day 10, the Excel file lives here, Sam reviews." A process can point to other processes as sub-processes. A process is amended whenever a task shows that something isn't spelled out.
   - **Reference notes**: file locations, structure chart, people, service providers, tech setup.
 - **Tasks**: the core of day-to-day work. A task is a single piece of work, such as "Q1 2027 reporting". It is a short stub that links to its process and holds only what's specific to that piece of work. Tasks run on a kanban board:
@@ -57,6 +59,7 @@ Your own documents, such as a draft report to review, stay wherever they are. Fu
     log.md
     handbook/
       README.md                overview, task statuses, process calendar, open gaps
+      structure.md             entities, domicile, regulatory status, standards, countries
       processes/
       reference/
 ```
@@ -71,14 +74,15 @@ All data is plain Markdown and YAML, so anything with file access can read and w
 .claude-plugin/plugin.json
 OPERATING-RULES.md        shared rules incl. General CFO approach; copied into every skill
 process-templates/        shipped process templates
+references/               shared reference pages
 skills/
-  fundcfo/                entry point and system skills (references/setup.md, upgrade.md)
-  <cfo-skill>/            SKILL.md + references/
+  fundcfo/                entry point; system/ holds setup.md and upgrade.md
+  <cfo-skill>/            SKILL.md, one folder per CFO skill
 scripts/                  dev tooling (sync-operating-rules.py)
 docs/                     this file, roadmap, changelog
 ```
 
-Instruction files refer to each other by relative path (`../../process-templates/` from a `SKILL.md`), never through host-specific variables.
+Instruction files refer to each other by relative path (`../../process-templates/`, `../../references/` from a `SKILL.md`), never through host-specific variables. Templates and reference pages name each other by file name.
 
 `OPERATING-RULES.md` is the single source of the rules every skill follows. Each `SKILL.md` carries a copy between `<!-- OPERATING-RULES:START -->` and `<!-- OPERATING-RULES:END -->`, because a skill can't assume another skill's file was read in the session. After editing it:
 
@@ -91,7 +95,7 @@ To release: bump `version` in `plugin.json`, merge to `main` (the update check r
 
 ```
 VERSION=$(python3 -c "import json; print(json.load(open('.claude-plugin/plugin.json'))['version'])")
-zip -r fundcfo-$VERSION.zip LICENSE .claude-plugin skills process-templates
+zip -r fundcfo-$VERSION.zip LICENSE .claude-plugin skills process-templates references
 ```
 
 ## Modes

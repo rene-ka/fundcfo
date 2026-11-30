@@ -1,7 +1,7 @@
 {
   "name": "fundcfo",
-  "description": "An assistant for the CFO of a VC fund: tasks, a handbook of your processes, and CFO skills. v0.5.1: data in ~/Documents/FundCFO with projects; live: task list and draft-report review.",
-  "version": "0.5.1",
+  "description": "An opinionated assistant for the CFO of a VC fund: tasks, a handbook of your processes, CFO skills with reference pages and process templates. v0.6.0 beta.",
+  "version": "0.6.0",
   "author": {
     "name": "René Kampschulte"
   },
