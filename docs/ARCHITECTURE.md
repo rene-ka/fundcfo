@@ -91,7 +91,7 @@ To release: bump `version` in `plugin.json`, merge to `main` (the update check r
 
 ```
 VERSION=$(python3 -c "import json; print(json.load(open('.claude-plugin/plugin.json'))['version'])")
-zip -r fundcfo-$VERSION.zip .claude-plugin skills process-templates
+zip -r fundcfo-$VERSION.zip LICENSE .claude-plugin skills process-templates
 ```
 
 ## Modes

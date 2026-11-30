@@ -19,7 +19,7 @@ Explore and learn about the structure · Review overall tasks (CFO 360) · Do a 
 
 ## Status
 
-**Version 0.5.0 (pilot).** The structure is in place: data root and projects, handbook, tasks, process templates and the CFO skills list. Most CFO skills are not live yet. See [docs/ROADMAP.md](docs/ROADMAP.md).
+**Version 0.5.1 (pilot).** The structure is in place: data root and projects, handbook, tasks, process templates and the CFO skills list. Most CFO skills are not live yet. See [docs/ROADMAP.md](docs/ROADMAP.md).
 
 Live now:
 
@@ -84,6 +84,10 @@ You can also call any skill directly, such as `/do-reporting` with a draft. Say 
 - FundCFO asks the Claude app for access to `Documents/FundCFO` only. If that folder doesn't exist yet, it offers to create it.
 - Once a day, FundCFO reads its latest version number from this GitHub repo and tells you if an update is available. Nothing about you or your data is sent.
 - Nothing reaches fundcfo.ai's servers. There are none.
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 RK Projects LLC. Use it, change it and share it freely; keep the license notice. FundCFO comes without warranty: check its work before relying on it.
 
 ## Credits
 

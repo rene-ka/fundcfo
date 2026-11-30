@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.1
+
+MIT license.
+
 ## 0.5.0
 
 Data gets a fixed home.
