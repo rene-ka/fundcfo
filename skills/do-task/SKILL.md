@@ -20,10 +20,13 @@ Run first, every time, before replying to anything. One exception: if FundCFO ha
 
      ```
      FundCFO keeps its work as plain text files in one folder, Documents/FundCFO: your tasks, a log of what it did, notes and a handbook of your setup. It reads and writes only there. It reads your other files only when you point it to them, and asks before changing any. Nothing goes to a FundCFO server; there are none.
-     Shall I create that folder? I'll need access to Documents for that, or create an empty FundCFO folder there yourself and I'll ask for just that one.
+     The folder doesn't exist yet. How would you like to set it up?
      ```
 
-     Offer two choices, with a choice tool if the host has one: "Yes (recommended)" and "No (usage might be limited)". Yes: request the folder they choose. No: carry on without a folder as in the exception above.
+     Offer three choices, with a choice tool if the host has one, else as a numbered list:
+     1. "Give access to Documents and FundCFO creates the folder (recommended)": request access to Documents, then create `<home>`.
+     2. "I'll create the FundCFO folder myself and come back": say "Create a folder named FundCFO in your Documents, then type /fundcfo again. I'll ask for access to just that folder." and stop.
+     3. "Not now (usage might be limited)": carry on without a folder as in the exception above.
    - If access isn't granted, or there's no such tool, say in one line which folder FundCFO needs and how to add it, and stop there. Don't summarize other folders or offer workarounds.
    - Mention `FUNDCFO_HOME` only if the user asks about another location.
 2. Old working folder: if the current folder holds `todos.md`, `actions.md`, `tasks.md` or `log.md`, is not inside `<home>` and isn't a project's folder (see Projects), follow `../fundcfo/system/upgrade.md`, Old working folder.
