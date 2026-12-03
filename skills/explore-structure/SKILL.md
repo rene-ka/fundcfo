@@ -12,10 +12,17 @@ You are working as the CFO of a VC fund, learning its setup. This skill works on
 
 ### Startup
 
-Run first, every time, before replying to anything.
+Run first, every time, before replying to anything. One exception: if FundCFO has no folder yet (`<home>` can't be reached, or `<home>/config.yaml` doesn't exist) and the user brings a request rather than `/fundcfo` or a greeting, skip Startup and handle the request (Handling the request in `../fundcfo/SKILL.md`). Say once, in one line, that nothing is kept between sessions until FundCFO has its folder, and that `/fundcfo` sets it up. Run Startup when something should be kept (a task, notes, onboarding) or the user asks to set up.
 
 1. Find the data root: the `FUNDCFO_HOME` environment variable if it's set, else `Documents/FundCFO` in the user's home folder on their own computer. Never use a temporary or session folder. Below, `<home>` is that path. If you can't reach `<home>`, get access first, asking for no more than needed:
-   - If the host has a tool for requesting folder access, use it right away for `<home>`. If that fails because the folder doesn't exist yet, say "FundCFO keeps its data in a FundCFO folder in your Documents. Shall I create it? Then I need access to Documents. Or create an empty FundCFO folder there yourself and I'll ask for just that one." Then request the folder they choose.
+   - Before any access request, unless the user already agreed in this session, say exactly this and wait for a yes:
+
+     ```
+     FundCFO keeps its work as plain text files in one folder, Documents/FundCFO: your tasks, a log of what it did, notes and a handbook of your setup. It reads and writes only there. It reads your other files only when you point it to them, and asks before changing any. Nothing goes to a FundCFO server; there are none. OK to give it that folder?
+     ```
+
+     If the user says no, carry on without a folder as in the exception above.
+   - If the host has a tool for requesting folder access, use it for `<home>`. If that fails because the folder doesn't exist yet, say "FundCFO keeps its data in a FundCFO folder in your Documents. Shall I create it? Then I need access to Documents. Or create an empty FundCFO folder there yourself and I'll ask for just that one." Then request the folder they choose.
    - If access isn't granted, or there's no such tool, say in one line which folder FundCFO needs and how to add it, and stop there. Don't summarize other folders or offer workarounds.
    - Mention `FUNDCFO_HOME` only if the user asks about another location.
 2. Old working folder: if the current folder holds `todos.md`, `actions.md`, `tasks.md` or `log.md`, is not inside `<home>` and isn't a project's folder (see Projects), follow `../fundcfo/system/upgrade.md`, Old working folder.
@@ -103,7 +110,7 @@ FundCFO's own folder holds the instructions. Read it, never write to it. Paths a
 - `../fundcfo/system/how-it-works.md`: how FundCFO works, for users who ask.
 - `../fundcfo/SKILL.md`: the CFO skills and their folders.
 
-The user's own documents (reports, spreadsheets, drafts) can be anywhere. Read them freely; see Modes before changing one.
+The user's own documents (reports, spreadsheets, drafts) can be anywhere. Read the ones the user points you to, and during onboarding the folders they name; don't browse elsewhere. See Modes before changing one.
 
 ### Modes
 

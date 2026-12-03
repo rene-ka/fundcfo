@@ -87,7 +87,7 @@ Built for Cowork (Claude desktop app, paid plan).
 
 1. Download `fundcfo-<version>.zip` from [GitHub releases](https://github.com/rene-ka/fundcfo/releases).
 2. In Cowork, add it as a custom plugin by uploading the zip.
-3. Type `/fundcfo` in any chat or Project. On first use it asks for access to `~/Documents/FundCFO`, asks what to call your first project, and sets it up. To grant as little as possible, create an empty `FundCFO` folder in Documents first.
+3. Type `/fundcfo` in any chat or Project. On first use it explains what it keeps where, asks for access to `~/Documents/FundCFO`, asks what to call your first project, and sets it up. To grant as little as possible, create an empty `FundCFO` folder in Documents first. Just asking a question works without any folder; see [What FundCFO touches on your machine](#what-fundcfo-touches-on-your-machine).
 
 ### Claude Code
 
@@ -124,10 +124,26 @@ What would you like to do?
 
 You can also call any skill directly, such as `/do-reporting` with a draft. Say "switch project" or "new project" to work with more than one setup, and "move project" to keep a project in another folder, such as a shared drive.
 
-## Data handling
+## What FundCFO touches on your machine
 
-- Sent to the AI model provider you run FundCFO with (Anthropic, when used as a Claude plugin): the documents you work on and your tasks and handbook, which may contain deal or people names.
-- Stored only on your machine, in `~/Documents/FundCFO`, or wherever you keep a project or handbook.
+FundCFO is plain Markdown instructions with no code of its own; the AI only runs a few simple commands, such as reading the clock, counting tasks and the daily update check. What it does with your files:
+
+- **Writes only in one folder**, `~/Documents/FundCFO` (or wherever you move a project or handbook). Before asking for access, it says what it keeps there. Everything is plain text you can open yourself:
+
+  ```
+  ~/Documents/FundCFO/
+    config.yaml            which project is active, FundCFO version
+    <project>/
+      config.yaml          team name, mode, usage
+      tasks.md             your task list
+      log.md               what FundCFO did, one line each
+      notes/               notes for tasks that need them
+      handbook/            your setup: structure, processes, reference
+  ```
+
+- **Reads your other files only when you point it to them**: a draft report, a spreadsheet, or during onboarding the folders you name. It asks before changing any of them.
+- **No folder needed to try it.** Ask a question without `/fundcfo` and it answers straight away. It only asks for the folder when something should be kept, such as a task.
+- **Sent to the AI model provider** you run FundCFO with (Anthropic, when used as a Claude plugin): the documents you work on and your tasks and handbook, which may contain deal or people names.
 - FundCFO asks the Claude app for access to `Documents/FundCFO` only. If that folder doesn't exist yet, it offers to create it.
 - Once a day, FundCFO reads its latest version number from this GitHub repo and tells you if an update is available. Nothing about you or your data is sent.
 - Nothing reaches any server run by FundCFO. There are none.

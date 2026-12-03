@@ -10,6 +10,7 @@ First full release: every CFO skill gets guidance, backed by reference pages and
 - Menu option 3, Periodic task check, is live. What each Menu option does now lives in `skills/fundcfo/system/menu.md`.
 - A request can draw on several CFO skills at once.
 - Two ways to use FundCFO: just trying it, or holistically (onboarding, tasks, handbook). Setup explains both; new projects start in trying mode, with no starter tasks, and FundCFO nudges lightly when knowing the setup would help. "How does this work?" explains it any time.
+- Trust on first use: before asking for folder access, FundCFO says what it keeps where and what it reads. Questions work without any folder. It reads the user's other files only when pointed to them. README: "What FundCFO touches on your machine".
 - Tasks can have notes files in `notes/`; onboarding keeps its findings there rather than in the handbook, and logs observations as Backlog tasks.
 - General CFO approach: accuracy with pragmatism, attention to risk, clear-cut on technicalities, extra care on cash and tax, and an opinionated stance with **Debatable** markers.
 - Handbook gets `structure.md` for the setup's structural facts; existing projects get it on upgrade. It supports funds still in setup.
