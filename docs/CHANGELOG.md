@@ -9,7 +9,7 @@ First full release: every CFO skill gets guidance, backed by reference pages and
 - 29 process templates, from onboarding, the quarterly LP report and the valuation round to payments, audit and tax; seven are minimal versions so far. The draft-report review also flags NAV mismatches, sensitive information and valuation questions.
 - Menu option 3, Periodic task check, is live. What each Menu option does now lives in `skills/fundcfo/system/menu.md`.
 - A request can draw on several CFO skills at once.
-- Two ways to use FundCFO: just trying it, or holistically (onboarding, tasks, handbook). Setup explains both; new projects start in trying mode, with no starter tasks, and FundCFO nudges lightly when knowing the setup would help. Menu option 4, "About / getting started", explains it, and so does asking any time.
+- Two ways to use FundCFO: light (just ask) or holistic (onboarding, tasks, handbook). Setup explains both; new projects start light, with no starter tasks, and FundCFO nudges lightly when knowing the setup would help. Menu option 4, "About / getting started", explains it, and so does asking any time.
 - Trust on first use: before asking for folder access, FundCFO says what it keeps where and what it reads. Questions work without any folder. It reads the user's other files only when pointed to them. README: "What FundCFO touches on your machine".
 - Tasks can have notes files in `notes/`; onboarding keeps its findings there rather than in the handbook, and logs observations as Backlog tasks.
 - General CFO approach: accuracy with pragmatism, attention to risk, clear-cut on technicalities, extra care on cash and tax, and an opinionated stance with **Debatable** markers.

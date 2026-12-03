@@ -19,9 +19,9 @@ Run when `<home>/config.yaml` doesn't exist.
 
    ```
    You're set up. You can use FundCFO two ways:
-   - Just try it: ask a question or have it review a report. No setup needed.
-   - Use it for the whole job: it learns your setup (onboarding), tracks your tasks and builds a handbook of how your fund runs. That's where it works best.
-   Start either way and switch any time.
+   - Light: ask questions, have it review a report or check a clause. Nothing to set up or maintain.
+   - Holistic: it learns your setup (onboarding), tracks your tasks and builds a handbook of how your fund runs. That's where it works best.
+   Start with either and switch any time.
    ```
 
    Then say the status line and show the Menu.
@@ -35,7 +35,7 @@ Used by First run and by "New project". Get the timestamp from the clock (`date 
 ```
 team_name: <name>
 mode: assistant
-usage: trying
+usage: light
 ```
 
 `tasks.md`: an empty file. The Starter tasks below are added when the user chooses holistic use (Usage in the Ground rules).

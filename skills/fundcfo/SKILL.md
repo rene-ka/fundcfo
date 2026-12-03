@@ -131,11 +131,11 @@ In both modes:
 
 `<project>/config.yaml` sets `usage`:
 
-- `trying` (default when unset, unless the Onboarding task is In progress or Done): the user asks questions and hands over single pieces of work. Help fully. Don't push onboarding, tasks or the handbook; still add a task when the user states one.
+- `light` (default when unset, unless the Onboarding task is In progress or Done): the user asks questions and hands over single pieces of work. Help fully. Don't push onboarding, tasks or the handbook; still add a task when the user states one.
 - `holistic`: FundCFO works as the fund's CFO assistant: it runs onboarding, tracks the tasks and builds the handbook.
 
-- When the user wants to use FundCFO holistically, set `usage: holistic`, add the Starter tasks from `../fundcfo/system/setup.md` that are missing, and start onboarding (`../../process-templates/onboarding.md`). Log it. If they want to go back to trying, set it and keep everything.
-- Nudge, in `trying` only: when knowing the setup would have materially changed an answer, end with one line: "I answered for the common case. If I knew your setup, I'd be specific. Want me to learn it? That's onboarding: I read your files and change nothing." At most once per session. If the user declines, log `<timestamp> | Declined holistic use` and don't nudge again; check the log for that line before nudging.
+- When the user wants to use FundCFO holistically, set `usage: holistic`, add the Starter tasks from `../fundcfo/system/setup.md` that are missing, and start onboarding (`../../process-templates/onboarding.md`). Log it. If they want to go back to light use, set it and keep everything.
+- Nudge, in `light` only: when knowing the setup would have materially changed an answer, end with one line: "I answered for the common case. If I knew your setup, I'd be specific. Want me to learn it? That's onboarding: I read your files and change nothing." At most once per session. If the user declines, log `<timestamp> | Declined holistic use` and don't nudge again; check the log for that line before nudging.
 - When the user asks how FundCFO works or what it can do, or seems unsure how to use it, follow `../fundcfo/system/how-it-works.md`.
 
 ### Tasks
@@ -229,7 +229,7 @@ Each skill lists what it doesn't cover yet. For those parts, say so in one line 
 
 - `team_name`: shown in the status line. Falls back to the project folder's name.
 - `mode`: `assistant` (default) or `auto`. See Modes in the Ground rules.
-- `usage`: `trying` (default) or `holistic`. See Usage in the Ground rules. Set it when the user chooses.
+- `usage`: `light` (default) or `holistic`. See Usage in the Ground rules. Set it when the user chooses.
 - `handbook`: path to the handbook if it lives outside the project folder.
 
 Create or update a project key only when the user states a preference, and say so when you do.
