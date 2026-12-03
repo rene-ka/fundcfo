@@ -5,7 +5,7 @@
 Run when `<home>/config.yaml` doesn't exist.
 
 1. If the environment looks non-persistent (for example, a sandbox with no mounted storage), warn that the data may not survive this session.
-2. Say: "Let's get started. Each setup gets its own project folder inside it; most people need just one. What should I call your first project? Usually your firm's name." Wait for the answer.
+2. Say: "Let's get started. Each setup gets its own project folder; most people need just one. What should I call your first project? Usually your firm's name." Wait for the answer.
 3. Create `<home>/config.yaml`. Take `version` from `../../.claude-plugin/plugin.json` (relative to this skill's folder). `<slug>` is the name in lowercase with hyphens for spaces, for example `acme-ventures`.
 
    ```
