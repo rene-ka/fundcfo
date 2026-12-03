@@ -52,7 +52,7 @@ What would you like to do?
      Try: "review my quarterly report"
   2) Review and work on your tasks
   3) Periodic task check
-  4) How does FundCFO work?
+  4) What can you do?
 ```
 
 `Try:` lines: one per file in `../../process-templates/` whose front matter has `status: complete` and `highlight: true`, taken from its `try:` line. Omit them if there are none. The four options and their order never change.

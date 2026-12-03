@@ -27,6 +27,6 @@ A routine check that nothing recurring or pending is slipping. Suggest it every 
 5. **Propose** new tasks for what's missing, chases and status changes. Add them once the user agrees (in auto mode, add them and say so) and log each one.
 6. For a wider look at risks, blind spots and strategy, offer the CFO 360 (`../cfo-360/SKILL.md`).
 
-## 4) How does FundCFO work?
+## 4) What can you do?
 
 Follow `../fundcfo/system/how-it-works.md`.

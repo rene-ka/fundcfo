@@ -120,7 +120,7 @@ What would you like to do?
      Try: "review my quarterly report"
   2) Review and work on your tasks
   3) Periodic task check
-  4) How does FundCFO work?
+  4) What can you do?
 ```
 
 You can also call any skill directly, such as `/do-reporting` with a draft. Say "switch project" or "new project" to work with more than one setup, and "move project" to keep a project in another folder, such as a shared drive.
