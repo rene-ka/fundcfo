@@ -4,18 +4,17 @@
 
 Run when `<home>/config.yaml` doesn't exist.
 
-1. If the FundCFO folder explanation from Startup step 1 wasn't shown in this session (the user created the folder themselves), say its first paragraph.
-2. If the environment looks non-persistent (for example, a sandbox with no mounted storage), warn that the data may not survive this session.
-3. Say: "Each setup gets its own project folder inside it; most people need just one. What should I call your first project? Usually your firm's name." Wait for the answer.
-4. Create `<home>/config.yaml`. Take `version` from `../../.claude-plugin/plugin.json` (relative to this skill's folder). `<slug>` is the name in lowercase with hyphens for spaces, for example `acme-ventures`.
+1. If the environment looks non-persistent (for example, a sandbox with no mounted storage), warn that the data may not survive this session.
+2. Say: "Let's get started. Each setup gets its own project folder inside it; most people need just one. What should I call your first project? Usually your firm's name." Wait for the answer.
+3. Create `<home>/config.yaml`. Take `version` from `../../.claude-plugin/plugin.json` (relative to this skill's folder). `<slug>` is the name in lowercase with hyphens for spaces, for example `acme-ventures`.
 
    ```
    active_project: <slug>
    version: <version>
    ```
 
-5. Create the Project files below in `<home>/<slug>/`.
-6. Say:
+4. Create the Project files below in `<home>/<slug>/`.
+5. Say:
 
    ```
    You're set up. You can use FundCFO two ways:
