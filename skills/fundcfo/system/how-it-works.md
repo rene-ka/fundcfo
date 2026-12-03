@@ -1,6 +1,6 @@
 # How FundCFO works
 
-For a user who asks how FundCFO works or what it can do. Explain in plain words and keep it short: the points below, in a few lines each at most, leaving out what they already know. No file paths unless asked. Paths here are relative to the skill's folder, as in the Ground rules.
+For Menu option 4, or a user who asks how FundCFO works or what it can do. Explain in plain words and keep it short: the points below, in a few lines each at most, leaving out what they already know. No file paths unless asked. Paths here are relative to the skill's folder, as in the Ground rules.
 
 - **Two ways to use it.** Just try it: ask a question, have it review a report, check a clause. No setup needed. Or use it for the whole job: it learns your setup, tracks your tasks and builds a handbook of how your fund runs. That's where it works best. Switch any time; just say so.
 - **What it can do.** It works the way a fund CFO does: checking, reporting, fund rules and tax, risk, modelling, payments, accounts, strategy, research. No need to pick a skill; just ask.

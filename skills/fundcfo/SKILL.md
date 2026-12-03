@@ -45,7 +45,7 @@ Status line: count open tasks (`grep -cE '^- \[(Backlog|Next up|In progress)\]' 
 
 ### Menu
 
-If the host has a tool for presenting a fixed set of choices (for example, Claude Code's AskUserQuestion), use it for these three options. If not, show this block exactly as written:
+If the host has a tool for presenting a fixed set of choices (for example, Claude Code's AskUserQuestion), use it for these four options. If not, show this block exactly as written:
 
 ```
 What would you like to do?
@@ -53,10 +53,10 @@ What would you like to do?
      Try: "review my quarterly report"
   2) Review and work on your tasks
   3) Periodic task check
-Ask "how does this work?" any time.
+  4) How does FundCFO work?
 ```
 
-With a choice tool, say the last line below it. `Try:` lines: one per file in `../../process-templates/` whose front matter has `status: complete` and `highlight: true`, taken from its `try:` line. Omit them if there are none. The three options and their order never change.
+`Try:` lines: one per file in `../../process-templates/` whose front matter has `status: complete` and `highlight: true`, taken from its `try:` line. Omit them if there are none. The four options and their order never change.
 
 For each option, follow its section in `../fundcfo/system/menu.md`.
 
