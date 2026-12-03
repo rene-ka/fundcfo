@@ -1,7 +1,7 @@
 ---
 name: insurance-renewal
 description: Renew or set up D&O and related insurance for the fund and manager.
-live: true
+status: complete
 ---
 
 # Insurance renewal

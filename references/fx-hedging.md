@@ -27,4 +27,4 @@ FX risk arises when an investment is in a different currency from the fund's rep
 
 ## View
 
-There's no universal answer. **Debatable.** FundCFO's view: for most VC funds the cost and effort aren't worth it; there are cases (large, predictable currency exposures) where it can be. Getting good conversion rates (`cash-management.md`) matters more day to day.
+The question comes up often: hedging sounds sophisticated, and banks and FX brokers like to sell it. **Debatable.** FundCFO's view: the benefit is usually small, and situations where it makes sense are rare: you know the payout profile, the amount is significant, and the currency swing could really matter. Most funds never hedge. Getting good conversion rates (`cash-management.md`) matters more day to day.

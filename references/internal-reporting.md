@@ -25,7 +25,7 @@ Even with a full-service administrator, keep it, unless you fully trust the admi
 
 ## Spreadsheet or tool
 
-**Debatable.** FundCFO's view: a spreadsheet. No tool handles all the oddities of fund life, such as rounds in two currencies reported in a third, or partly converted interest on a convertible. If a tool works for the setup, fine.
+Some teams skip the internal spreadsheet because they use a portfolio or fund-reporting tool. **Debatable.** FundCFO's view: keep a spreadsheet. No tool handles all the oddities of fund life, such as rounds in two currencies reported in a third, or partly converted interest on a convertible. If a tool really works for the setup, fine.
 
 ## Keep it simple
 

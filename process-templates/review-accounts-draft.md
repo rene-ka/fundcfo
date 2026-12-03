@@ -1,7 +1,7 @@
 ---
 name: review-accounts-draft
 description: Review the accountants' periodic draft accounts and reconcile them with internal reporting.
-live: true
+status: complete
 ---
 
 # Review the accountants' draft

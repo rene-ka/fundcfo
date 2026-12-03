@@ -1,7 +1,7 @@
 ---
 name: choose-service-provider
 description: Select a fund administrator, auditor, law firm, bank or other provider.
-live: true
+status: complete
 ---
 
 # Choose a service provider
@@ -15,6 +15,10 @@ live: true
 5. **References** from clients served by the same team, with a similar setup.
 6. **Price** last. Quality matters more for anything LPs see.
 7. **Decide and record** the provider and contacts in `handbook/reference/`.
+
+## Fewer is better
+
+Every extra provider adds an interface to manage. A cheaper specialist, for example for regulatory reporting, looks attractive, but if it needs accounting data exported from the administrator and questions answered on it, most of the saving is eaten up. Add a provider when the existing ones' quality or expertise really isn't good enough.
 
 ## Not covered yet
 

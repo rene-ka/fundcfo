@@ -14,7 +14,16 @@ Run when `<home>/config.yaml` doesn't exist.
    ```
 
 4. Create the Project files below in `<home>/<slug>/`.
-5. Say: "You're set up. Now let's get to work..." Then say the status line and show the Menu.
+5. Say:
+
+   ```
+   You're set up. You can use FundCFO two ways:
+   - Just try it: ask a question or have it review a report. No setup needed.
+   - Use it for the whole job: it learns your setup (onboarding), tracks your tasks and builds a handbook of how your fund runs. That's where it works best.
+   Start either way and switch any time.
+   ```
+
+   Then say the status line and show the Menu.
 
 ## Project files
 
@@ -25,14 +34,10 @@ Used by First run and by "New project". Get the timestamp from the clock (`date 
 ```
 team_name: <name>
 mode: assistant
+usage: trying
 ```
 
-`tasks.md`:
-
-```
-- [Next up] Onboarding | Get a sense of the setup: fill in handbook/structure.md, then what exists, where it lives, who does what. Anything without a process goes to Open gaps in the handbook. | |
-- [Backlog] Complete the handbook | Write up the setup's processes, working through Open gaps | |
-```
+`tasks.md`: an empty file. The Starter tasks below are added when the user chooses holistic use (Usage in the Ground rules).
 
 `log.md`:
 
@@ -104,4 +109,13 @@ For example: sub-threshold AIFM, EuVECA, authorised AIFM, host AIFM, exempt repo
 Vintage, size, investment period, management fee basis, carry and hurdle. Point to the LPA for detail.
 ```
 
-Create `handbook/processes/` and `handbook/reference/` when the first file goes into them.
+Create `handbook/processes/`, `handbook/reference/` and `notes/` when the first file goes into them.
+
+## Starter tasks
+
+Added to `tasks.md` when the user chooses holistic use, skipping any that already exist:
+
+```
+- [Next up] Onboarding | Learn the setup and how it's run, following process-templates/onboarding.md. Notes in notes/onboarding.md; builds the handbook; observations become Backlog tasks. | |
+- [Backlog] Complete the handbook | Write up the setup's processes, working through Open gaps | |
+```

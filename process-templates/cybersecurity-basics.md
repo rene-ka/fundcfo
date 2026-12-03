@@ -1,7 +1,7 @@
 ---
 name: cybersecurity-basics
 description: Put basic cybersecurity in place for a small fund team and keep it running.
-live: true
+status: complete
 ---
 
 # Cybersecurity basics

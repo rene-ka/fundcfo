@@ -32,3 +32,4 @@ The UN Principles for Responsible Investment are widely used. You can state that
 - For a fund that isn't a dedicated ESG fund, the key choice is "comply or explain" on the relevant disclosure obligations. Complying here means following the reporting and process requirements, not making ESG-friendly investments.
 - Most funds explain: a short standard paragraph on why they don't comply, plus required documents on the website.
 - The fund-formation lawyers have the details, and the rules change. Check the current requirements.
+- EU funds classified under Article 8 or 9 (promoting ESG characteristics, or with a sustainable investment objective) are a different case: they need a dedicated disclosure and reporting setup. Not covered yet.

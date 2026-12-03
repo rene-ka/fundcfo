@@ -26,8 +26,8 @@ The Menu is fixed and part of the shared operating rules:
 - **CFO skills**: the ways a CFO works, such as reviewing tasks, exploring the structure, reporting, risk, modelling and interpreting contracts. They carry judgment and know-how, not fixed procedures. Each has its own folder, says which reference pages and process templates it uses, and names what it doesn't cover yet.
 - **General CFO approach**: the judgment every skill applies. It is part of the shared operating rules, not a skill of its own.
 - **System skills**: what FundCFO itself does. These are startup on every run, setup, upgrades, and turning a process template into a process.
-- **Process templates**: generic how-tos for recurring work, such as quarterly reporting, including common pitfalls and important notes. CFO skills link to them where a procedure matters.
-- **Reference pages**: shared background knowledge (valuation, LP reporting, tax, regulation, cash and more), one page per topic, used by several skills. FundCFO is opinionated; contested positions are marked **Debatable**.
+- **Process templates**: generic how-tos for recurring work, such as quarterly reporting, including common pitfalls and important notes. CFO skills link to them where a procedure matters. Each is marked `status: complete` or `status: minimal` (a first, minimal version).
+- **Reference pages**: technical references and general information (valuation, LP reporting, tax, regulation, cash and more), one page per topic, used by several skills. FundCFO is opinionated; contested positions are marked **Debatable**.
 
 **Data, per project**
 
@@ -76,7 +76,7 @@ OPERATING-RULES.md        shared rules incl. General CFO approach; copied into e
 process-templates/        shipped process templates
 references/               shared reference pages
 skills/
-  fundcfo/                entry point; system/ holds setup.md and upgrade.md
+  fundcfo/                entry point; system/ holds setup.md, upgrade.md, menu.md and how-it-works.md
   <cfo-skill>/            SKILL.md, one folder per CFO skill
 scripts/                  dev tooling (sync-operating-rules.py)
 docs/                     this file, roadmap, changelog

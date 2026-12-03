@@ -1,13 +1,17 @@
 # Changelog
 
-## 0.6.0
+## 1.0.0
 
-Content: every CFO skill gets guidance. Beta.
+First full release: every CFO skill gets guidance, backed by reference pages and process templates.
 
 - One skill folder per CFO skill (15), each naming the reference pages and processes it uses and what it doesn't cover yet. "Answer fund dynamics / LPA question" becomes `fund-rules`.
-- `references/`: shared reference pages on valuation, LP reporting, internal reporting, portfolio monitoring, accounting, audit, tax, regulation, marketing rules, AML/KYC, ESG, cash management, payment security, FX hedging, insurance, cybersecurity, fund operations, the management company, fund setup and the annual cycle.
-- Around 30 process templates, from the quarterly LP report and valuation round to payments, audit and year-end; eight are stubs marked not built yet. The draft-report review also flags NAV mismatches, sensitive information and valuation questions.
-- General CFO approach: keep it simple, go slow on cash and tax, protect the portfolio and relationships, and an opinionated stance with **Debatable** markers.
+- `references/`: 25 shared reference pages, from valuation, LP reporting, accounting and audit to tax, regulation, AML/KYC, CRS/FATCA, ESG, cash, payment security, operations, the management company, fund setup, fund model, fundraising and the annual cycle.
+- 29 process templates, from onboarding, the quarterly LP report and the valuation round to payments, audit and tax; seven are minimal versions so far. The draft-report review also flags NAV mismatches, sensitive information and valuation questions.
+- Menu option 3, Periodic task check, is live. What each Menu option does now lives in `skills/fundcfo/system/menu.md`.
+- A request can draw on several CFO skills at once.
+- Two ways to use FundCFO: just trying it, or holistically (onboarding, tasks, handbook). Setup explains both; new projects start in trying mode, with no starter tasks, and FundCFO nudges lightly when knowing the setup would help. "How does this work?" explains it any time.
+- Tasks can have notes files in `notes/`; onboarding keeps its findings there rather than in the handbook, and logs observations as Backlog tasks.
+- General CFO approach: accuracy with pragmatism, attention to risk, clear-cut on technicalities, extra care on cash and tax, and an opinionated stance with **Debatable** markers.
 - Handbook gets `structure.md` for the setup's structural facts; existing projects get it on upgrade. It supports funds still in setup.
 - `skills/fundcfo/references/` renamed `system/`.
 

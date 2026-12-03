@@ -1,7 +1,7 @@
 ---
 name: review-draft-report
 description: Cross-check a draft quarterly or other fund report for inconsistencies against other sources and against itself.
-live: true
+status: complete
 highlight: true
 try: "review my quarterly report"
 ---
@@ -43,7 +43,7 @@ You flag where documents disagree. You don't decide which figure is right, and y
 ## Method
 
 1. **Timestamp.** Run `date -u +%Y-%m-%dT%H:%M:%SZ` once at the start and use that value for the run. Never guess the time. If you can't run it, ask the user for the date and time.
-2. **First run.** If Startup just ran Setup, also tell the user, in two sentences: the documents you review are sent to Anthropic to be processed in this session; nothing goes to fundcfo.ai's servers.
+2. **First run.** If Startup just ran Setup, also tell the user, in two sentences: the documents you review are sent to the AI model provider (Anthropic, when run as a Claude plugin) to be processed in this session; nothing goes to any server run by FundCFO.
 3. **Read every document fully.** If a file can't be read or parses badly (scanned image, garbled tables), say so plainly and never fill in numbers you couldn't read.
 4. **Check** every number, name and paragraph as described above.
 5. **Reply in chat**, then **log the run** to `log.md`.

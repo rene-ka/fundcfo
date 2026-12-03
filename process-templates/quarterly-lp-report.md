@@ -1,12 +1,16 @@
 ---
 name: quarterly-lp-report
 description: Produce the quarterly (or other periodic) report to LPs, from data roll-forward to dispatch.
-live: true
+status: complete
 ---
 
 # Quarterly LP report
 
 Sub-processes: `valuation-round.md`, `portfolio-company-updates.md`, `management-letter.md`. After drafting: `review-draft-report.md`.
+
+## The general setup
+
+The finance team keeps an internal reporting file and syncs it with the administrator's data. Then the report is produced one of two ways: a PDF you create, usually with a designer, or a report the administrator produces with your input. Some LPs also want reporting in their own format; produce those alongside.
 
 ## When
 

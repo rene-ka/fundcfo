@@ -1,20 +1,20 @@
 # Roadmap
 
-## 0.6: content (current, beta)
+## 1.0: content (current)
 
 Guidance for every CFO skill, shared reference pages and process templates. Each skill names what it doesn't cover yet.
 
-## 0.6.x
+## 1.0.x
 
-- Fill the gaps the skills list, starting with the stub templates (management letter, portfolio-company updates, notices, regulatory filings, FATCA/CRS, ESG, AGM, distributions).
+- Clarify wording that's too terse in places, and bring more skills up to the depth of Do reporting.
+- Sharpen the line between reference pages (technical background) and process templates (how the work gets done).
+- Fill the gaps the skills list, starting with the stub templates (management letter, notices, regulatory filings, FATCA/CRS, ESG, AGM, distributions).
 - Fund-level calculations as a reference: IRR, TVPI, DPI, fees, carry waterfalls.
 - LPA mechanics: equalisation, side letters, key person, defaults, extensions.
 
 ## Later
 
-- **Onboarding**: one question at a time, surveying the files first, with visible progress. Ends with a read-back: "tell me about my setup".
 - **Discover and flag**: notice mismatches between what the handbook says and what happens in daily work.
-- **CFO 360**: periodic high-level review of tasks, report cycle, risks, regulation, fund lifecycle.
 - **Nudges on the Menu**: suggestions such as checking the quarterly report, exploring the setup, reviewing periodic tasks.
 - **Task wrap-up**: close tasks that are essentially done and move the remainder to the backlog; park or escalate tasks that linger.
 - **Permission matrix**: what FundCFO may do on its own, per mode and type of action.

@@ -9,7 +9,7 @@
 
 ## Instantly non-compliant almost everywhere
 
-A public website soliciting money from anyone; newspaper or magazine ads; social media; public conference pitches. Marketing must be targeted, and you must know that each recipient qualifies.
+A public website soliciting money from anyone; newspaper or magazine ads; social media; public conference pitches. Marketing must be targeted, and you must know that each recipient qualifies. Pre-marketing is different (see below), but be careful with anything truly public.
 
 ## Country by country vs passport
 
@@ -28,7 +28,7 @@ Market only to accredited investors (roughly: income above $200k a year or net w
 
 ## Middle East
 
-Be extremely careful; penalties can be severe. Talk to lawyers before approaching anyone in the region.
+Be extremely careful; penalties for breaking the rules can be severe. Talk to lawyers before approaching anyone in the region.
 
 ## Pre-marketing
 
@@ -38,9 +38,10 @@ Be extremely careful; penalties can be severe. Talk to lawyers before approachin
 
 ## Reverse solicitation
 
-- If the investor approached you, you may market to them. Experts increasingly doubt how reliable this is.
+- If the investor approached you, you may market to them. Experts' opinions vary widely on how reliable this is.
 - Document it: from a general confirmation in the subscription form to keeping the investor's first inbound email. The clearer, the better.
-- **Debatable.** FundCFO's view: use it as a fallback for countries where a licence is too costly or complex, not as the main channel. Most investors arriving that way would look odd.
+- **Debatable.** FundCFO's view: use it as a fallback for countries where a licence is too costly or complex, not as the main channel.
+- It's readily accepted while the mood is good. When things go sour, an LP admitted that way has leverage over you, especially if they can show you prompted them to get in touch to create the appearance of reverse solicitation. Be clean from the start.
 
 ## Risks
 
@@ -54,4 +55,4 @@ Be extremely careful; penalties can be severe. Talk to lawyers before approachin
 - Always market only to investors who qualify as professional. Non-negotiable.
 - Be practical on the regulatory paperwork. If you qualify for EuVECA, apply. Approaching EU investors while the application is pending is technically not allowed; some managers accept that risk because approval can take months.
 - Country by country: do the local filings where cost and complexity justify it; otherwise consider reverse solicitation.
-- Where rules are simply too restrictive, stay out, even if it means turning an LP down.
+- Where rules are simply too restrictive, stay out, even if it means turning an LP down. Tell the LP openly and let them find a way; they'll often have dealt with their particular situation in other funds.

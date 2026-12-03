@@ -45,7 +45,7 @@ The company's valuation can rise 10x while the fund's stake rises only 4x, becau
 ## Share classes and waterfalls
 
 - Up rounds only: ignore the liquidation waterfall. Pro rata pays everyone more than the preferences would.
-- Down round, or a discount below the last round: model the waterfall to see what the fund would receive on exit or liquidation. Build it from your reading of the documents, then confirm it with the investment manager, and if needed the company's lawyers. Preference wording varies a lot.
+- Down round, or a discount below the last round: model the waterfall to see what the fund would receive on exit or liquidation. Build it from your reading of the documents, then confirm it with the investment manager, and if needed the company's lawyers. Preference wording, and the legal structure behind it, varies a lot.
 - Using a senior series' price for a junior series is acceptable: assume an exit where both get the same payout. Option-style pricing of each class isn't feasible.
 
 ## Special cases
@@ -59,7 +59,7 @@ The rules above work about 99% of the time. Look again when:
 
 ## Accounts
 
-- IFRS: IFRS 13 fair value, level 3 inputs. Following this page is consistent with IFRS. IPEV is a separate standard that happens to be aligned; auditors check IFRS, not IPEV.
+- IFRS: IFRS 13 fair value, level 3 inputs. Following this page is consistent with IFRS. IPEV is a separate standard that happens to be aligned; auditors check IFRS, and IPEV too where the LPA requires it.
 - Local GAAP that caps investments at cost (German GAAP, for example): track both values. See `accounting.md`.
 
 ## Valuation policy

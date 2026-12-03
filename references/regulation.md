@@ -44,13 +44,13 @@ Low probability, high impact: you have to get things quite wrong to be noticed, 
 
 ### Offshore (for example the Channel Islands, Cayman)
 
-- Regulators tend to act like service providers for the industry: fast and pragmatic, without being lax. They want to see that the people are of good standing and competent.
+- Regulators tend to act like service providers for the industry: fast and pragmatic, without necessarily being lax. They want to see that the people are of good standing and competent.
 - Work through a local administrator or lawyer who knows the process.
 - Substance matters: show real activity in the offshore location; don't run everything from another country where the fund could be seen to be managed.
 
 ## Related
 
 - Marketing and fundraising: `marketing-rules.md`
-- AML/KYC and CRS/FATCA: `aml-kyc.md`
+- AML/KYC: `aml-kyc.md`; CRS/FATCA: `crs-fatca.md`
 - ESG and SFDR: `esg.md`
 - Domicile choice: `fund-setup.md`

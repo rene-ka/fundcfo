@@ -4,7 +4,7 @@ Often run by the CFO. Not legal or insurance advice.
 
 ## D&O and its relatives
 
-"D&O" is used here as shorthand for cover against claims arising from investment management. Exact policy names differ (management liability, GP liability, professional indemnity). For most VC teams it's the most important policy.
+"D&O" is used here as shorthand for cover against claims arising from investment management. Exact policy names differ (management liability, GP liability, professional indemnity). For most VC teams it's the most important policy, usually together with E&O (errors and omissions), which covers mistakes the team makes.
 
 Why:
 

@@ -1,10 +1,14 @@
 ---
 name: lp-onboarding-closing
 description: Admit LPs at a closing: subscription documents, KYC and tax forms.
-live: true
+status: complete
 ---
 
 # LP onboarding and closing
+
+## How to go about it
+
+Know who keeps the tracker of each LP's status (often the administrator or the lawyers), then chase LPs until everyone has completed every required document. The items below are what has to be complete.
 
 ## Steps
 
@@ -22,4 +26,4 @@ Equalisation for subsequent closings, side letters and MFN processes, transfers 
 
 ## Related
 
-`fund-setup.md`, `regulation.md`.
+`fundraising.md`, `regulation.md`.

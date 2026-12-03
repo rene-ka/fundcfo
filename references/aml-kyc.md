@@ -1,14 +1,16 @@
-# AML / KYC, CRS / FATCA
+# AML / KYC
 
-Not legal advice. Treat AML seriously: it fights serious crime, and getting it wrong carries legal and reputational risk. There's no "good enough" here; aim for full compliance.
+Not legal advice. Take AML seriously: it fights serious crime, and getting it wrong carries legal and reputational risk. But be realistic: many required processes do little in practice. Think for yourself about the real risks, and keep the processes as simple as compliance allows.
+
+CRS and FATCA are a separate topic: `crs-fatca.md`.
 
 ## Scope
 
 A fund manager meets AML at several levels:
 
 - **The management company** as a normal business: suppliers, payments.
-- **The fund**: money in from LPs, money out to investments and back to LPs.
-- **The portfolio**: transactions involving portfolio companies and co-investors. You may need to diligence co-investors, or make sure companies have proper procedures.
+- **The fund**: money in from LPs, money out to investments and back to LPs. By far the biggest focus.
+- **The portfolio**: transactions involving portfolio companies and co-investors. You may need to diligence co-investors, or make sure companies have proper procedures. Not common in practice; watch out for investments in higher-risk jurisdictions.
 
 ## Two kinds of work
 
@@ -18,8 +20,7 @@ A fund manager meets AML at several levels:
 ## Understanding the rules
 
 - Rules differ a lot by country. Example: in the US the manager has few direct obligations (the banks carry them); Germany requires an AML officer named to the regulator and an annual AML audit.
-- Start with the fund's domicile, then check foreign or global rules that apply through LPs, investments or banks. Most requirements come from the domicile and the banking jurisdictions, but double-check before onboarding an LP or investing in a new country.
-- Confirm the intended setup with the fund-formation lawyers, even if the administrator seems to know.
+- Start with the fund's domicile.
 
 ## The core idea
 
@@ -40,10 +41,3 @@ Most teams use a risk-based approach: classify investors (for example green, yel
 
 - Regulatory: up to criminal charges.
 - Reputational: even without a breach of the rules, a dubious investor becoming public is very damaging.
-
-## CRS / FATCA
-
-- Rules to catch tax evasion through foreign accounts: US FATCA, then the OECD's Common Reporting Standard. The fund reports investors to its local tax authority, which passes the data to other countries.
-- Investors confirm their status in a questionnaire at onboarding, coordinated by the administrator, sometimes with the tax advisor.
-- The tricky part is classification. Almost every investor is either an individual or an entity that is a passive non-financial foreign entity (passive NFFE). The terminology confuses people, so be ready to help inexperienced LPs tick the right boxes.
-- Non-compliance with FATCA can mean withholding tax. In practice no investor is admitted without the questionnaire. Do it properly; it isn't hard.

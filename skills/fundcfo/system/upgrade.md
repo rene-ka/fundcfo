@@ -49,6 +49,6 @@ Then continue with Startup step 6.
 
 None.
 
-### Steps to 0.6.0
+### Steps to 1.0.0
 
 - Create `handbook/structure.md` in every project as `setup.md`, Project files, describes, if it doesn't exist. Leave existing files unchanged.

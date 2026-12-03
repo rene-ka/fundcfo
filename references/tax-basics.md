@@ -4,7 +4,13 @@ Not tax advice. Use it to spot issues and ask the right questions; confirm with 
 
 ## Tax rules aren't intuitive
 
-Don't infer what's required from what would make sense. Rules regularly hit things they weren't designed for. Example: an entity was judged to have no US income, but accrued (unpaid) interest on a convertible note counted as US income, a filing was missed, and a penalty followed. Respect the unknown unknowns.
+Don't infer what's required from what would make sense. Rules regularly hit things they weren't designed for; PFIC is a classic case (see `us-tax.md`). Respect the unknown unknowns.
+
+## Be healthily fearful of tax
+
+- Mistakes can be irreversible and cost real money.
+- They often surface late. You can be non-compliant for years with a sleeping risk, until a tax audit or an exit brings it up. Take the work seriously even when it looks like a shallow exercise.
+- Follow market practice. Don't get creative or try out your own structuring ideas; that usually ends in costly surprises.
 
 ## Which countries matter
 
@@ -14,7 +20,7 @@ In theory any country could impose obligations. In practice, a fund is in scope 
 - **B)** investments
 - **C)** investors
 
-List all investors and investments by country; that's the set to check. For each, confirm the rules: often a line from the fund-formation lawyers saying nothing is needed is enough; if unsure, ask a local tax expert. Re-run the list when a new country appears through a new LP or a new investment.
+List all investors and investments by country; that's the set to check. For each, confirm the rules: often a line from the fund-formation lawyers saying nothing is needed is enough; if unsure, ask a local tax expert. Most obligations come from the fund's domicile, but foreign rules can apply through LPs, investments or banks; double-check before admitting an LP or investing in a new country. Confirm the intended setup with the lawyers even if the administrator seems to know. Re-run the list when a new country appears through a new LP or a new investment.
 
 ## Concepts
 
@@ -36,4 +42,4 @@ Tax law must be interpreted, so some residual risk always remains. Acting purely
 
 ## Don't be your LPs' tax advisor
 
-LPs will want you to confirm their tax position, so they have someone to blame later. Be friendly, help, but connect them to an expert they engage themselves. If you share a view, do it by phone with a plain disclaimer that you're not a tax advisor. An email from five years ago can be used against you.
+LPs will want you to confirm their tax position, so they have someone to blame later. Be friendly, help, but connect them to an expert they engage themselves. If you share a view, do it by phone with a plain disclaimer that you're not a tax advisor. An email from five years ago can be used against you, and if the LP suffers a tax loss and you're seen as having given tax advice, the liability can be huge.

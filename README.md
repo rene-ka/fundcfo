@@ -13,13 +13,58 @@ fundcfo.ai: an assistant for the CFO of a VC fund. It runs in Claude Cowork and 
 
 More detail: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
-## CFO skills
+## What's inside
 
-Explore and learn about the structure · Review overall tasks (CFO 360) · Do a specific task · Drive a process · Confirm or check something · Do reporting · Fund rules: LPA, regulation, tax obligations · Look at something from a risk perspective · Strategize on operations · Strategize on the fund · Model something · Research something · Prepare payments · Create or review financial accounts · Exegesis: interpret rules, regulation and contracts
+### 15 CFO skills
+
+The ways a fund CFO works, each with its own guidance.
+
+| Skill | What it does |
+|---|---|
+| Explore the structure | Learns your setup and how it's actually run, like a new CFO onboarding: entities, standards, providers, who does what, which files are the source of truth. |
+| CFO 360 | The big picture: what's urgent, where you are in the cycle, early warnings, top risks. |
+| Do a task | Works a task end to end, using your process or a template. |
+| Drive a process | Your task list, status and next steps, who to chase. |
+| Check something | Answers the day-to-day questions, checked and reconciled before committing to a number. |
+| Do reporting | Produces the quarterly LP report, and reviews a draft for inconsistencies. |
+| Fund rules | What the LPA, regulation and tax rules mean for your setup. |
+| Risk | Tax, regulation and LPA compliance: what could go wrong, how likely, how bad, and what to do about it. |
+| Strategize on operations | Quality of providers and tools, in-house or outsourced, who owns what. |
+| Strategize on the fund | Deployment capacity, the path to your target multiple and carry, recycling, domicile, fund model, fundraising. |
+| Model something | Fund model, reserves, operating model, ManCo budget, capital call plan, dilution, waterfalls. |
+| Research | New rules, market practice, a provider, with sources weighed. |
+| Prepare payments | Wires, FX and payment runs, with fraud checks. FundCFO never sends money itself. |
+| Accounts | Reviews the accountants' drafts and annual accounts, drafts notes, runs the audit, bridges local GAAP to fair value. |
+| Exegesis | Reads an LPA clause, a side letter or a regulation word by word. |
+
+### 25 reference pages
+
+Technical references and general information a fund CFO draws on, with clear positions.
+
+- **Reporting and valuation**: valuation (IPEV, write-downs, waterfalls), LP reporting (Invest Europe, ILPA), internal reporting, portfolio monitoring
+- **Accounting and audit**: accounting (including the local-GAAP fair-value bridge), audit
+- **Tax**: tax basics, US tax (K-1s, ECI, PFIC, W-8/W-9), German tax
+- **Regulation and compliance**: regulation (AIFMD, EuVECA, SEC), marketing rules, AML/KYC, CRS/FATCA, ESG and SFDR
+- **Cash**: cash management (banks, bridge lines, FX), payment security, FX hedging
+- **Operations and risk**: fund operations and service providers, the management company, insurance, cybersecurity
+- **The fund**: fund setup (domicile, team, lawyers), fund model, fundraising, the annual cycle
+
+### 29 process templates
+
+Step-by-step how-tos with common pitfalls. FundCFO copies them into your handbook and adapts them to your setup.
+
+- **Getting started**: onboarding
+- **Reporting**: quarterly LP report, valuation round, portfolio-company updates, review a draft report
+- **Accounts and audit**: review the accountants' draft, annual audit, audit confirmations
+- **Cash**: capital call planning, release a payment, FX conversion
+- **Tax**: tax compliance cycle, PFIC statements, W-8/W-9 forms
+- **Onboarding investments and LPs**: new investment, LP onboarding and closing, AML/KYC setup
+- **Operations**: choose a service provider, ManCo budget update, invoice routing, insurance renewal, cybersecurity basics
+- **Minimal versions so far** (7): management letter, capital call and distribution notices, regulatory filings, FATCA/CRS classification, ESG/SFDR, AGM preparation, exit distributions
 
 ## Status
 
-**Version 0.6.0 (beta).** Every CFO skill now has guidance, backed by shared reference pages and around 30 process templates. Each skill says what it doesn't cover yet; expect gaps. See [docs/ROADMAP.md](docs/ROADMAP.md).
+**Version 1.0.0.** Every CFO skill has guidance, backed by the reference pages and process templates above. Each skill says what it doesn't cover yet; expect gaps. See [docs/ROADMAP.md](docs/ROADMAP.md).
 
 FundCFO is opinionated. It takes positions on how to run fund finance, and marks the contested ones as debatable so you can follow your own setup instead.
 
@@ -74,18 +119,18 @@ What would you like to do?
   1) Add a task, ask a question, or just chat
      Try: "review my quarterly report"
   2) Review and work on your tasks
-  3) Periodic task check (coming soon)
+  3) Periodic task check
 ```
 
 You can also call any skill directly, such as `/do-reporting` with a draft. Say "switch project" or "new project" to work with more than one setup, and "move project" to keep a project in another folder, such as a shared drive.
 
 ## Data handling
 
-- Sent to Anthropic when you run it: the documents you work on and your tasks and handbook, which may contain deal or people names.
+- Sent to the AI model provider you run FundCFO with (Anthropic, when used as a Claude plugin): the documents you work on and your tasks and handbook, which may contain deal or people names.
 - Stored only on your machine, in `~/Documents/FundCFO`, or wherever you keep a project or handbook.
 - FundCFO asks the Claude app for access to `Documents/FundCFO` only. If that folder doesn't exist yet, it offers to create it.
 - Once a day, FundCFO reads its latest version number from this GitHub repo and tells you if an update is available. Nothing about you or your data is sent.
-- Nothing reaches fundcfo.ai's servers. There are none.
+- Nothing reaches any server run by FundCFO. There are none.
 
 ## License
 

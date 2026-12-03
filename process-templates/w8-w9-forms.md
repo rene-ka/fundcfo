@@ -1,7 +1,7 @@
 ---
 name: w8-w9-forms
 description: Collect, keep current and use investors' W-8 and W-9 forms.
-live: true
+status: complete
 ---
 
 # W-8 and W-9 forms

@@ -1,11 +1,11 @@
 ---
 name: regulatory-filings
 description: Prepare the manager's and fund's periodic regulatory filings.
-live: false
+status: minimal
 ---
 
 # Regulatory filings
 
-Not covered yet. Say so in one line, then help in general terms. Offer to draft a process with the user and save it in the handbook.
+Minimal version. Say so in one line, use what's below, and otherwise help in general terms. Offer to draft a process with the user and save it in the handbook.
 
-What is known: which regimes need annual filings (`regulation.md`); the administrator usually helps. Check `handbook/structure.md` for the regulatory status.
+What's here so far: which regimes need annual filings (`regulation.md`); the administrator usually helps. Check `handbook/structure.md` for the regulatory status.

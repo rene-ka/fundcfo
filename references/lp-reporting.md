@@ -2,6 +2,8 @@
 
 The periodic report to investors on the fund's performance. Not the same as the annual financial statements, which the accountants produce under IFRS or local GAAP.
 
+LPs are the fund's customers. Treat them with white gloves and avoid anything that could even mildly upset them. Help them, but don't act as their tax or legal advisor (see `tax-basics.md`).
+
 ## Schedule
 
 - The LPA sets the frequency and the standard. Quarterly is most common.
@@ -10,7 +12,7 @@ The periodic report to investors on the fund's performance. Not the same as the 
 
 ## Format
 
-- Most funds treat the report as marketing and have it designed. That costs time and money. Some top US funds send very plain reports and impress through performance.
+- Most funds treat the report as marketing and have it designed (a professional layout). That costs time and money. Some top US funds send very plain reports and impress through performance.
 - LPs expect a PDF. A dashboard is nice to have, not a substitute.
 
 ## Workflow
@@ -21,7 +23,7 @@ The periodic report to investors on the fund's performance. Not the same as the 
 ## Side letters and extra information
 
 - Send side-letter information as separate Excel or PDF files, at the same time as the main report.
-- With many LPs, you can leave sensitive detail out of the main report and share a back-up pack with a select group.
+- If LPs ask for specific or more detailed data, keep it out of the main report and send it separately to those who asked.
 
 ## Sensitive information
 
@@ -34,13 +36,13 @@ The periodic report to investors on the fund's performance. Not the same as the 
 ### Invest Europe Investor Reporting Guidelines
 
 - The European standard, lengthy and detailed. Split into "requirements" and "additional possible disclosures".
-- **Debatable.** FundCFO's view: be reasonable. If a "required" item has little use in your setup, or disclosing it would hurt the fund or a company, leave it out. A useful report that protects the portfolio matters more than ticking every box. The section on information per investment (investment thesis, co-sponsors, key-personnel changes, strategy changes) is the usual problem.
+- **Debatable.** FundCFO's view: be reasonable. If a "required" item has little use in your setup, or disclosing it would hurt the fund or a company, leave it out. A useful report that protects the portfolio matters more than ticking every box.
 - Its examples don't cover everything; most funds that claim compliance report less than the full list.
 
 ### ILPA Quarterly Reporting Standards
 
 - The US standard, shorter, framed as best practice rather than a rulebook.
-- Don't confuse it with ILPA's separate reporting template for fees, expenses and carried interest, which covers what the manager earns, including income from portfolio companies.
+- Don't confuse it with ILPA's separate reporting template for fees, expenses and carried interest, which covers what the manager earns, including income from portfolio companies (confusingly, it's called the "ILPA Reporting Template").
 - The portfolio-company section was written with PE in mind. For VC, keep it much shorter; you can't collect that detail across a large portfolio.
 
 ## Consistency

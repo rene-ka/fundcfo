@@ -1,7 +1,7 @@
 ---
 name: release-payment
 description: Release a payment from the fund (or the management company) safely.
-live: true
+status: complete
 ---
 
 # Release a payment
@@ -24,9 +24,9 @@ Lighter, but keep the call-back for new or changed bank details and for anything
 
 ## Common pitfalls
 
-- Bank details changed in the last version of an annex.
-- Paying before signing because the deal "is basically done".
-- Confirming only by email.
+- Bank details changed in the last version of an annex. That's exactly how a sophisticated fraud scheme switches accounts.
+- Paying before signing because the deal "is basically done". Not common, but never accept it: only signed deals get wired. That rule alone prevents many problems.
+- Confirming only by email. A big risk: a compromised mailbox defeats it.
 
 ## Related
 
