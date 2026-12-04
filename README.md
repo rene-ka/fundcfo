@@ -155,4 +155,6 @@ FundCFO is plain Markdown instructions with no code of its own; the AI only runs
 
 ## Credits
 
+Content based on [fundcfo.co](https://fundcfo.co).
+
 Inspired by [gstack](https://github.com/garrytan/gstack).
