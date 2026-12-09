@@ -20,6 +20,7 @@ Guidance for every CFO skill, shared reference pages and process templates. Each
 - **Permission matrix**: what FundCFO may do on its own, per mode and type of action.
 - **Reference materials and standards**: ILPA, AICPA, CFA Institute.
 - **Email and Slack.**
+- **Log as an audit trail**: a fuller record of what FundCFO did and why: who asked, which sources and file versions it used, what it changed, approvals given and review results. Tamper-evident and exportable for auditors.
 - **Connect tasks and log to other systems**: keep the task list or the log in a tool the team already uses, such as a task tracker, instead of only in Markdown.
 - **Data root as a git repository**: history and backup for free, and a sandboxed agent can clone it at the start and push at the end.
 - **Plugin marketplace**: install and update from this repo in Claude Code.
