@@ -54,17 +54,17 @@ Technical references and general information a fund CFO draws on, with clear pos
 Step-by-step how-tos with common pitfalls. FundCFO copies them into your handbook and adapts them to your setup.
 
 - **Getting started**: onboarding
-- **Reporting**: quarterly LP report, valuation round, portfolio-company updates, review a draft report
+- **Reporting**: quarterly LP report, valuation round, portfolio-company updates, management letter, review a draft report
 - **Accounts and audit**: review the accountants' draft, annual audit, audit confirmations
 - **Cash**: capital call planning, release a payment, FX conversion
 - **Tax**: tax compliance cycle, PFIC statements, W-8/W-9 forms
 - **Onboarding investments and LPs**: new investment, LP onboarding and closing, AML/KYC setup
 - **Operations**: choose a service provider, ManCo budget update, invoice routing, insurance renewal, cybersecurity basics
-- **Minimal versions so far** (7): management letter, capital call and distribution notices, regulatory filings, FATCA/CRS classification, ESG/SFDR, AGM preparation, exit distributions
+- **Minimal versions so far** (6): capital call and distribution notices, regulatory filings, FATCA/CRS classification, ESG/SFDR, AGM preparation, exit distributions
 
 ## Status
 
-**Version 1.0.0.** Every CFO skill has guidance, backed by the reference pages and process templates above. Each skill says what it doesn't cover yet; expect gaps. See [docs/ROADMAP.md](docs/ROADMAP.md).
+**Version 1.0.1.** Every CFO skill has guidance, backed by the reference pages and process templates above. Each skill says what it doesn't cover yet; expect gaps. See [docs/ROADMAP.md](docs/ROADMAP.md).
 
 FundCFO is opinionated. It takes positions on how to run fund finance, and marks the contested ones as debatable so you can follow your own setup instead.
 

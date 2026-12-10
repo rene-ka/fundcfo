@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Management letter: full process template (who leads it, a format you can keep, a simple structure, tone, what to leave out). Six templates are still minimal versions.
+- Roadmap: log as an audit trail.
+
 ## 1.0.0
 
 First full release: every CFO skill gets guidance, backed by reference pages and process templates.

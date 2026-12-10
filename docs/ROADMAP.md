@@ -8,7 +8,7 @@ Guidance for every CFO skill, shared reference pages and process templates. Each
 
 - Clarify wording that's too terse in places, and bring more skills up to the depth of Do reporting.
 - Sharpen the line between reference pages (technical background) and process templates (how the work gets done).
-- Fill the gaps the skills list, starting with the stub templates (management letter, notices, regulatory filings, FATCA/CRS, ESG, AGM, distributions).
+- Fill the gaps the skills list, starting with the stub templates (notices, regulatory filings, FATCA/CRS, ESG, AGM, distributions).
 - Fund-level calculations as a reference: IRR, TVPI, DPI, fees, carry waterfalls.
 - LPA mechanics: equalisation, side letters, key person, defaults, extensions.
 
@@ -16,7 +16,6 @@ Guidance for every CFO skill, shared reference pages and process templates. Each
 
 - **Discover and flag**: notice mismatches between what the handbook says and what happens in daily work.
 - **Nudges on the Menu**: suggestions such as checking the quarterly report, exploring the setup, reviewing periodic tasks.
-- **Task wrap-up**: close tasks that are essentially done and move the remainder to the backlog; park or escalate tasks that linger.
 - **Permission matrix**: what FundCFO may do on its own, per mode and type of action.
 - **Reference materials and standards**: ILPA, AICPA, CFA Institute.
 - **Email and Slack.**

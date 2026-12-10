@@ -210,4 +210,4 @@ If the handbook has its own process for either, follow that instead. Templates a
 
 ## Not covered yet
 
-Writing the portfolio-company updates and the management letter (both stubs); checking a report against the full Invest Europe or ILPA requirements; other reports (annual review, ESG reports).
+The format of the per-company LP updates (a first version); checking a report against the full Invest Europe or ILPA requirements; other reports (annual review, ESG reports).
